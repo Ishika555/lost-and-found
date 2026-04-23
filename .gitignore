@@ -1,0 +1,18 @@
+# ── Node ─────────────────────────────────
+node_modules/
+
+# ── Environment files (never commit secrets)
+.env
+.env.local
+.env.production
+
+# ── React build output
+frontend/build/
+
+# ── OS files
+.DS_Store
+Thumbs.db
+
+# ── Editor
+.vscode/
+*.log
